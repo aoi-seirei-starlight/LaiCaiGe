@@ -1,0 +1,86 @@
+*{
+	margin: 0;
+	padding: 0;
+}
+body{
+	background-color: #fdde36;
+}
+
+.loading,.main{
+	border: 1px solid #fdde36;
+	width: 300px;
+	height: 300px;
+	position: absolute;
+	top: calc(50vh - 150px);
+	left: calc(50vw - 150px);
+}
+
+.loading{
+	background-image: url(../img/0.png);
+}
+
+.main{
+	position: relative;
+	display: none;
+}
+.main>input{
+	width: 100%;
+	height: 100%;
+	background-color: initial;
+	border: 0;
+	position: absolute;
+}
+.main>img{
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	display: none;
+}
+.main>.ctl{
+	margin-top: 100%;
+}
+.main>.ctl>span{
+	width: 70px;
+	text-align: center;
+	font-size: 20px;
+	color: #fff;
+	display: inline-block
+}
+.main>.ctl>div{
+	width: 160px;
+	height: 14px;
+	background-color: rgba(255, 255, 255, .5);
+	display: inline-block;
+}
+.main>.ctl>div>div{
+	width: 0%;
+	height: 100%;
+	background-color: #fff;
+}
+.main>.error{
+	text-align: center;
+	font-size: 20px;
+}
+
+.msg{
+	width: 150px;
+	font-size: 16px;
+	color: #fff;
+	text-align: center;
+	position: fixed;
+	right: 20px;
+	bottom: 50px;
+}
+
+.ICPMsg{
+	width: 100vw;
+	font-size: 12px;
+	text-align: center;
+	color: #fff;
+	/* background-color: #fff; */
+	position: absolute;
+	bottom: 10px;
+}
+.ICPMsg a{
+	color: #fff;
+}
